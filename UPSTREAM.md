@@ -4,9 +4,9 @@ The vendored mining stack in
 `qbitleap-solo-miner/upstream/qbit-mining-bootstrap/` is an unmodified copy of:
 
 - Repository: `https://github.com/Qbit-Org/qbit-mining-bootstrap.git`
-- Commit: `8c561dce7b27c9e12f4bb74ab9c481cf6f1bf5ba`
+- Commit: `96e6097f8fb6923a1922ba15cde50fa4ea93a15c`
 - Upstream branch at import: `main`
-- Upstream-reported version: `3.1.1`
+- Upstream-reported version: `3.1.2`
 
 Umbrel-specific code must remain outside the vendored directory. The upstream
 integrity workflow compares every tracked path, blob, and executable bit against
